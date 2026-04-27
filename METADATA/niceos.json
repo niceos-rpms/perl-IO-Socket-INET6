@@ -1,0 +1,145 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-io-socket-inet6:perl-io-socket-inet6:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Errno)",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(IO::Socket)",
+      "perl(Socket)",
+      "perl(Socket6) >= 0.12",
+      "perl(Test::More)",
+      "perl(Test::Pod) >= 1.14",
+      "perl(Test::Pod::Coverage) >= 1.04",
+      "perl(Test::TrailingSpace)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(vars)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Carp)",
+      "perl(Errno)",
+      "perl(IO::Socket)",
+      "perl(Socket)",
+      "perl(Socket6) >= 0.12"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-IO-Socket-INET6@2.73-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7fc5044d9f2398bec7bcc49050cf9c8d3865171085a019a37c56269825af6fe3",
+  "metadata_format": 2,
+  "package_dir": "perl-IO-Socket-INET6",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-IO-Socket-INET6.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "IO-Socket-INET6-2.73.tar.gz",
+        "gost12": "781278f4fe8bc90ffaa6bcd01609196a4fdee5787639b26753b95e784f4fbef0",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "IO-Socket-INET6-2.73.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/IO/IO-Socket-INET6-2.73.tar.gz",
+        "sha256": "b6da746853253d5b4ac43191b4f69a4719595ee13a7ca676a8054cf36e6d16bb",
+        "size": 27786,
+        "token": "https://cpan.metacpan.org/modules/by-module/IO/IO-Socket-INET6-2.73.tar.gz",
+        "wanted": "IO-Socket-INET6-2.73.tar.gz"
+      },
+      {
+        "dst_name": "IO-Socket-INET6-2.72-fix_die_in_test.patch",
+        "gost12": "ae34d98e43292b705bcc218718484befa03ae519b7227ba86d12b45326739fd0",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "IO-Socket-INET6-2.72-fix_die_in_test.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-IO-Socket-INET6/raw/rawhide/f/IO-Socket-INET6-2.72-fix_die_in_test.patch",
+        "sha256": "b90f27716b09e4acf4b0d38f628481c65877441269a40009d4b262c88e223314",
+        "size": 515,
+        "token": "https://src.fedoraproject.org/rpms/perl-IO-Socket-INET6/raw/rawhide/f/IO-Socket-INET6-2.72-fix_die_in_test.patch",
+        "wanted": "IO-Socket-INET6-2.72-fix_die_in_test.patch"
+      },
+      {
+        "dst_name": "IO-Socket-INET6-2.72-bz1207174-fix_random_test_error.patch",
+        "gost12": "5c39927ca6ef9b3f93a036bdd78f14cf686c437c52d1103338d714ee73c4cabb",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "IO-Socket-INET6-2.72-bz1207174-fix_random_test_error.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-IO-Socket-INET6/raw/rawhide/f/IO-Socket-INET6-2.72-bz1207174-fix_random_test_error.patch",
+        "sha256": "4215fef249d61f8d98c4a6650635e2b66d3337894d69ddd888c98dceff87a046",
+        "size": 501,
+        "token": "https://src.fedoraproject.org/rpms/perl-IO-Socket-INET6/raw/rawhide/f/IO-Socket-INET6-2.72-bz1207174-fix_random_test_error.patch",
+        "wanted": "IO-Socket-INET6-2.72-bz1207174-fix_random_test_error.patch"
+      }
+    ],
+    "patches_total": 2,
+    "sources_total": 1,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.73-1",
+    "gost12": "9b6e491127b2615f85ef2ead858eefc2bfdb78ad59ff46bc603e439adce957ef",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-IO-Socket-INET6",
+    "preprocessed_sha256": "3b80d71b3f7140942707c3c2cf313b718cb33d63948305ca930cd19cf6e329d3",
+    "release": "1",
+    "sha256": "956ad8b1570ba3b2225d2fcf6a543a023eedbf49a5f0c2ec87045284937cf3bf",
+    "summary": "Perl object interface for AF_INET/AF_INET6 domain sockets",
+    "url": "https://metacpan.org/release/IO-Socket-INET6",
+    "version": "2.73"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

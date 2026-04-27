@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/IO-Socket-INET6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-IO-Socket-INET6",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-IO-Socket-INET6"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.73-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "956ad8b1570ba3b2225d2fcf6a543a023eedbf49a5f0c2ec87045284937cf3bf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7fc5044d9f2398bec7bcc49050cf9c8d3865171085a019a37c56269825af6fe3"
+        }
+      ],
+      "purl": "pkg:rpm/perl-IO-Socket-INET6@2.73-1",
+      "type": "library",
+      "version": "2.73-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b6da746853253d5b4ac43191b4f69a4719595ee13a7ca676a8054cf36e6d16bb"
+        }
+      ],
+      "name": "IO-Socket-INET6-2.73.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/IO/IO-Socket-INET6-2.73.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "IO-Socket-INET6-2.73.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b90f27716b09e4acf4b0d38f628481c65877441269a40009d4b262c88e223314"
+        }
+      ],
+      "name": "IO-Socket-INET6-2.72-fix_die_in_test.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-IO-Socket-INET6/raw/rawhide/f/IO-Socket-INET6-2.72-fix_die_in_test.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "IO-Socket-INET6-2.72-fix_die_in_test.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4215fef249d61f8d98c4a6650635e2b66d3337894d69ddd888c98dceff87a046"
+        }
+      ],
+      "name": "IO-Socket-INET6-2.72-bz1207174-fix_random_test_error.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-IO-Socket-INET6/raw/rawhide/f/IO-Socket-INET6-2.72-bz1207174-fix_random_test_error.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "IO-Socket-INET6-2.72-bz1207174-fix_random_test_error.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/IO-Socket-INET6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-IO-Socket-INET6",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-IO-Socket-INET6"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.73-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "956ad8b1570ba3b2225d2fcf6a543a023eedbf49a5f0c2ec87045284937cf3bf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7fc5044d9f2398bec7bcc49050cf9c8d3865171085a019a37c56269825af6fe3"
+        }
+      ],
+      "purl": "pkg:rpm/perl-IO-Socket-INET6@2.73-1",
+      "type": "library",
+      "version": "2.73-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

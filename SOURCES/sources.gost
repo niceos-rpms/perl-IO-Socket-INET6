@@ -1,0 +1,3 @@
+5c39927ca6ef9b3f93a036bdd78f14cf686c437c52d1103338d714ee73c4cabb  IO-Socket-INET6-2.72-bz1207174-fix_random_test_error.patch
+ae34d98e43292b705bcc218718484befa03ae519b7227ba86d12b45326739fd0  IO-Socket-INET6-2.72-fix_die_in_test.patch
+781278f4fe8bc90ffaa6bcd01609196a4fdee5787639b26753b95e784f4fbef0  IO-Socket-INET6-2.73.tar.gz
